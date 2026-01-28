@@ -1,0 +1,29 @@
+:root{
+  --bg:#111827;
+  --card:#0f1724;
+  --accent:#34d399;
+  --muted:#9ca3af;
+}
+*{box-sizing:border-box}
+body{
+  font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background:linear-gradient(180deg,#06070a 0%, #08131a 100%);
+  color:#e6eef8;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  margin:0;
+  gap:24px;
+  flex-direction:column;
+}
+h1{font-size:28px;margin:8px 0 0}
+.game-container{display:flex;gap:20px;align-items:flex-start}
+canvas{background:linear-gradient(180deg,#0b1220,#041021);border-radius:8px;box-shadow:0 6px 20px rgba(2,6,23,0.7);}
+.info{display:flex;flex-direction:column;gap:8px;font-size:16px;color:var(--muted)}
+.hint{font-size:13px;color:#9ca3af}
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.6)}
+.overlay.hidden{display:none}
+.overlay-content{background:var(--card);padding:20px;border-radius:10px;text-align:center}
+#restartBtn{background:var(--accent);color:#042018;border:none;padding:8px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+#restartBtn:hover{filter:brightness(0.95)}
